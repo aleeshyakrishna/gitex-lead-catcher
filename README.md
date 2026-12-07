@@ -1,5 +1,9 @@
 # ⚡ GITEX Lead Catcher · صائد العملاء الذكي
 
+### 🔗 [Live demo → gitex-lead-catcher-aleeshya.netlify.app](https://gitex-lead-catcher-aleeshya.netlify.app/)
+
+*Open it on your phone and choose "Add to Home Screen" to use it full-screen like an app.*
+
 **A mobile-first AI lead assistant for GITEX Global, Dubai.**
 Snap business cards, let Gemini read, research and rank every lead, then send personalised follow-ups in English, Arabic, or both. Built for the GDG Dubai GITEX workshop.
 
