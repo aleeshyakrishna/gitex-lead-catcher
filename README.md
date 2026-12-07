@@ -79,8 +79,8 @@ Rank by fit score → 🔥 hot ≥ 75 · ☀️ warm ≥ 45 · ❄️ cold
 ## 🚀 Run it locally
 
 ```bash
-git clone <this-repo-url>
-cd gitex-lead-catcher-workshop/app
+git clone https://github.com/aleeshyakrishna/gitex-lead-catcher.git
+cd gitex-lead-catcher/app
 python3 -m http.server 5173
 ```
 
